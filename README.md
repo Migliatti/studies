@@ -4,7 +4,7 @@ Repositório pessoal para acompanhar meu progresso, registrar anotações e guar
 
 > **Meta:** Dominar uma ferramenta por etapa, construir algo prático em cada fase e evitar arquitetura distribuída antes de ter uma API completa em produção.
 >
-> **Ritmo:** prazos assumem ~12–15h/semana, já incluindo ~2h da trilha de lógica. Se uma fase ultrapassar o prazo máximo em mais de 50% (ex.: 6 semanas viram 9), cortar escopo opcional em vez de estender indefinidamente.
+> **Ritmo:** prazos assumem ~12–15h/semana, já incluindo ~2h da trilha de lógica. Se uma fase ultrapassar o prazo máximo em 50% ou mais (ex.: 6 semanas viram 9), cortar escopo opcional em vez de estender indefinidamente.
 
 ---
 
@@ -94,10 +94,10 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 
 - [ ] **TypeScript (tipos, interfaces, generics, union types, `tsconfig.json` em modo `strict`)**
   - Estudar em: [TypeScript Handbook (PT-BR)](https://www.typescriptlang.org/pt/docs/handbook/)
-- [ ] **Node.js 24 LTS (Event Loop, programação assíncrona, `fs`, `node:http`, módulos ESM, *type stripping* nativo)**
+- [ ] **Node.js 26 LTS (Event Loop, programação assíncrona, `fs`, `node:http`, módulos ESM, *type stripping* nativo)**
   - Estudar em: [Node.js Learn](https://nodejs.org/learn)
   - Como rodar TypeScript: `node src/server.ts` (*type stripping* nativo) + `tsc --noEmit` para checar tipos; imports locais com extensão `.ts`
-  - Atenção: *type stripping* não suporta `enum`, `namespace` nem parameter properties — ative `erasableSyntaxOnly` no `tsconfig`
+  - Atenção: *type stripping* não suporta `enum`, `namespace` nem parameter properties — ative `erasableSyntaxOnly` e `allowImportingTsExtensions` no `tsconfig` (o segundo é necessário para o `tsc --noEmit` aceitar imports `.ts`)
   - Guia geral: [Roadmap Node.js (roadmap.sh)](https://roadmap.sh/nodejs)
 - [ ] **Framework HTTP — escolha: [Express 5](https://expressjs.com/)**
   - Para depois do projeto final: [Fastify](https://fastify.dev/) (performance/schemas), [Hono](https://hono.dev/) (edge), [NestJS](https://docs.nestjs.com/) (corporativo)
@@ -190,7 +190,7 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 - [ ] Criar `Dockerfile` + `docker-compose.yml` subindo API, PostgreSQL e Redis com um comando.
 - [ ] Substituir o banco de teste manual por Testcontainers e rodar a suíte de integração contra PostgreSQL real.
 - [ ] Configurar workflow no `.github/workflows/` para rodar os testes automaticamente.
-- [ ] Exibir relatório de cobertura no CI.
+- [ ] Atingir ≥ 70% de cobertura nas regras de negócio e exibir o relatório no CI.
 - [ ] Publicar a API com URL pública, PostgreSQL e Redis gerenciados.
 - [ ] Registrar comandos essenciais em `./notas/05-testes-docker.md`.
 
@@ -204,11 +204,11 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 
 Ideia sugerida: **API de Gestão de Assinaturas**, **Sistema de Controle Financeiro Multiusuário** ou **Backend de Pedidos/Reservas**.
 
-- [ ] Node.js 24 LTS + TypeScript (`strict: true`) + Express 5
+- [ ] Node.js 26 LTS + TypeScript (`strict: true`) + Express 5
 - [ ] PostgreSQL (Drizzle ou Prisma) com migrações versionadas
 - [ ] Autenticação JWT + senhas com Argon2 ou bcrypt + controle de acesso no servidor
 - [ ] Validação de entrada com Zod e tratamento padronizado de erros
-- [ ] Redis para cache e *rate limiting*
+- [ ] Redis para *rate limiting* no login (e cache apenas se a medição feita na Fase 4 justificar)
 - [ ] Documentação OpenAPI/Swagger funcional
 - [ ] Testes automatizados com Vitest (cobertura ≥ 70% nas regras de negócio) + banco real via Testcontainers
 - [ ] Docker Compose + GitHub Actions funcionando
