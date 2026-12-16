@@ -3,15 +3,18 @@
 Repositório pessoal para acompanhar meu progresso, registrar anotações e guardar projetos práticos rumo à primeira vaga de desenvolvimento backend.
 
 > **Meta:** Dominar uma ferramenta por etapa, construir algo prático em cada fase e evitar arquitetura distribuída antes de ter uma API completa em produção.
+>
+> **Ritmo:** prazos assumem ~12–15h/semana, já incluindo ~2h da trilha de lógica. Se uma fase ultrapassar o prazo máximo em mais de 50% (ex.: 6 semanas viram 9), cortar escopo opcional em vez de estender indefinidamente.
 
 ---
 
 ## Estrutura Sugerida para Este Repositório
 
 ```text
-meu-estudo-backend/
+studies/
 ├── README.md                  # Este checklist principal
 ├── notas/                     # Resumos em Markdown com minhas palavras
+│   ├── 00-logica.md
 │   ├── 01-fundamentos.md
 │   ├── 02-ts-nodejs.md
 │   ├── 03-banco-de-dados.md
@@ -40,13 +43,32 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 - [ ] **DeepLearning.AI (Cursos Curtos):** [deeplearning.ai/courses](https://www.deeplearning.ai/courses) — Cursos gratuitos sobre prompting, aplicações GenAI e agentes.
 - [ ] **Anthropic Academy:** [academy.claude.com/courses](https://academy.claude.com/courses) — Cursos gratuitos sobre Claude Code, MCP, APIs e fluência em IA.
 - [ ] **GitHub Copilot Docs:** [docs.github.com/en/copilot](https://docs.github.com/en/copilot) — Boas práticas de assistente no editor.
-- [ ] **OWASP Top 10 para LLMs (2026):** [honeyhive.ai/learn/owasp-llm-top-10](https://www.honeyhive.ai/learn/owasp-llm-top-10) — Riscos como *Prompt Injection* e *Excessive Agency* ao integrar IA em backends.
+- [ ] **OWASP Top 10 para Aplicações LLM:** [genai.owasp.org/llm-top-10](https://genai.owasp.org/llm-top-10/) — Riscos como *Prompt Injection* e *Excessive Agency* ao integrar IA em backends.
+- [ ] Registrar prompts úteis, erros encontrados em código gerado e lições em `./notas/06-ia-workflow.md` (atualizar em todas as fases).
+
+---
+
+## Trilha Paralela: Lógica e Estruturas de Dados
+
+**Objetivo:** Preparar para testes técnicos de entrevistas.
+
+**Carga:** ~2h/semana (2–3 exercícios) durante todas as fases, já contada no ritmo do topo.
+
+- [ ] Arrays, strings e hash maps
+- [ ] Pilhas e filas
+- [ ] Recursão
+- [ ] Ordenação e busca binária
+- [ ] Noção de Big-O
+  - Praticar em: [Beecrowd](https://judge.beecrowd.com/), [LeetCode](https://leetcode.com/), [NeetCode Roadmap](https://neetcode.io/roadmap)
+- [ ] Registrar padrões resolvidos em `./notas/00-logica.md`.
 
 ---
 
 ## Fase 1: Fundamentos (Web, Linux e Git)
 
 **Objetivo:** Entender como a internet transporta requisições e dominar o terminal e o controle de versão.
+
+**Prazo estimado:** 2–3 semanas
 
 - [ ] **Como a Web funciona (HTTP/HTTPS, DNS, métodos, status codes, headers, cookies)**
   - Estudar em: [MDN Web Docs — Visão Geral do HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview)
@@ -68,41 +90,48 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 
 **Objetivo:** Escrever servidores HTTP tipados e assíncronos usando apenas uma stack base.
 
+**Prazo estimado:** 4–5 semanas
+
 - [ ] **TypeScript (tipos, interfaces, generics, union types, `tsconfig.json` em modo `strict`)**
   - Estudar em: [TypeScript Handbook (PT-BR)](https://www.typescriptlang.org/pt/docs/handbook/)
-- [ ] **Node.js 24 ou 26 LTS (Event Loop, programação assíncrona, `fs`, `node:http`, módulos ESM, *type stripping* nativo)**
+- [ ] **Node.js 24 LTS (Event Loop, programação assíncrona, `fs`, `node:http`, módulos ESM, *type stripping* nativo)**
   - Estudar em: [Node.js Learn](https://nodejs.org/learn)
+  - Como rodar TypeScript: `node src/server.ts` (*type stripping* nativo) + `tsc --noEmit` para checar tipos; imports locais com extensão `.ts`
+  - Atenção: *type stripping* não suporta `enum`, `namespace` nem parameter properties — ative `erasableSyntaxOnly` no `tsconfig`
   - Guia geral: [Roadmap Node.js (roadmap.sh)](https://roadmap.sh/nodejs)
-- [ ] **Framework HTTP (escolher 1 para começar, depois explorar os demais)**
-  - Opção inicial simples: [Express 5](https://expressjs.com/)
-  - Opção focada em performance/schemas: [Fastify](https://fastify.dev/)
-  - Opção edge/multi-runtime: [Hono](https://hono.dev/)
-  - Opção corporativa (pós-base): [NestJS](https://docs.nestjs.com/)
+- [ ] **Framework HTTP — escolha: [Express 5](https://expressjs.com/)**
+  - Para depois do projeto final: [Fastify](https://fastify.dev/) (performance/schemas), [Hono](https://hono.dev/) (edge), [NestJS](https://docs.nestjs.com/) (corporativo)
+- [ ] **Configuração por variáveis de ambiente (`.env` no `.gitignore`, `.env.example` versionado, validação das variáveis com Zod na inicialização, 12-factor)**
+  - Estudar em: [The Twelve-Factor App](https://12factor.net/)
+- [ ] **Testes desde o primeiro endpoint com Vitest (+ Supertest para rotas HTTP)**
+  - Estudar em: [Vitest Guide](https://vitest.dev/guide/) e [Supertest](https://github.com/ladjs/supertest)
 
 **Prática da Fase 2:**
 - [ ] Criar um servidor HTTP puro com Node.js + TypeScript sem frameworks (para entender `req` e `res`).
-- [ ] Criar uma API CRUD básica com Express 5 ou Fastify.
+- [ ] Criar uma API CRUD básica com Express 5.
+- [ ] Escrever testes Vitest para cada rota do CRUD.
 - [ ] Registrar aprendizados em `./notas/02-ts-nodejs.md`.
 
 ---
 
-## Fase 3: Camada de Dados (SQL, PostgreSQL, ORM e Redis)
+## Fase 3: Camada de Dados (SQL, PostgreSQL e ORM)
 
 **Objetivo:** Dominar modelagem relacional e consultas SQL antes de depender de abstrações.
+
+**Prazo estimado:** 3–4 semanas
 
 - [ ] **SQL Puro (`SELECT`, `JOIN`, agregações, normalização, índices, transações ACID, `EXPLAIN` e problema N+1)**
   - Praticar no navegador: [SQLBolt](https://sqlbolt.com/)
 - [ ] **PostgreSQL (instalação, criação de tabelas, chaves estrangeiras, migrações)**
   - Estudar em: [Tutorial Oficial do PostgreSQL](https://www.postgresql.org/docs/current/tutorial.html)
+  - Rodar localmente com o instalador oficial ou `docker run --name pg -e POSTGRES_PASSWORD=postgres -p 5432:5432 -d postgres` (no Windows: Docker Desktop com WSL2)
 - [ ] **ORM / Query Builder em TypeScript (escolher 1)**
   - Foco em controle SQL e leveza: [Drizzle ORM com PostgreSQL](https://orm.drizzle.team/docs/get-started-postgresql)
   - Foco em schema-first e abstração: [Prisma ORM Docs](https://www.prisma.io/docs)
-- [ ] **Redis (cache de consultas frequentes, TTL e *rate limiting*)**
-  - Estudar em: [Redis Docs](https://redis.io/docs/latest/) e [Redis Tutorials](https://redis.io/tutorials/)
 
 **Prática da Fase 3:**
 - [ ] Conectar a API da Fase 2 ao PostgreSQL e modelar pelo menos 2 tabelas relacionadas (ex.: `users` e `orders`).
-- [ ] Adicionar cache com Redis em uma rota de leitura.
+- [ ] Testar as queries/repositórios com Vitest contra um banco PostgreSQL de teste separado (ex.: um segundo database local ou um contêiner próprio), nunca contra o banco de desenvolvimento. Na Fase 5 esse setup é automatizado com Testcontainers.
 - [ ] Registrar queries úteis e conceitos em `./notas/03-banco-de-dados.md`.
 
 ---
@@ -111,18 +140,30 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 
 **Objetivo:** Construir contratos confiáveis, validar entradas e proteger a aplicação contra falhas comuns.
 
+**Prazo estimado:** 5–6 semanas
+
 - [ ] **Design de APIs REST (recursos no plural, paginação, idempotência, versionamento `/v1`, códigos HTTP)**
 - [ ] **Documentação de Contratos (OpenAPI / Swagger)**
   - Estudar em: [Swagger / OpenAPI Specification](https://swagger.io/docs/specification/about) e [OpenAPI Learn](https://learn.openapis.org)
 - [ ] **Validação de Schemas e Tipagem em Runtime**
   - Estudar em: [Zod Documentation](https://zod.dev/)
-- [ ] **Autenticação e Autorização (hash de senha com Argon2/bcrypt, JWT, noções de OAuth2, RBAC)**
+- [ ] **Autenticação e Autorização (hash de senha com Argon2/bcrypt, JWT com expiração curta + refresh token e revogação, noções de OAuth2, RBAC)**
+- [ ] **Rate limiting com Redis (proteger login e rotas públicas contra abuso)**
+  - Estudar em: [Redis Docs](https://redis.io/docs/latest/) e [Redis Tutorials](https://redis.io/tutorials/)
+- [ ] **Cache com Redis (TTL e invalidação ao escrever) — só depois de medir uma rota lenta**
+- [ ] **Falha do Redis (decisão documentada):** o cache falha aberto (a API segue sem cache); o rate limiter falha fechado nas rotas sensíveis (login retorna `503` em vez de liberar tentativas ilimitadas) e registra erro nos logs
+- [ ] **Tratamento de erros centralizado (middleware de erro, classes de erro, respostas padronizadas sem stack trace)**
+- [ ] **Logs estruturados com Pino (com `redact` para `Authorization`, senhas e tokens)**
+  - Estudar em: [Pino](https://getpino.io/)
 - [ ] **Segurança Web (OWASP Top 10:2025)**
   - Estudar em: [OWASP Top 10:2025 Oficial](https://top10.owasp.org/2025/)
   - Checklist mínimo: Controle de acesso no servidor + prevenção a SSRF (A01), dependências atualizadas (A03), queries parametrizadas contra SQL Injection (A05), tratamento explícito de exceções *fail-closed* sem vazar stack traces (A10).
 
 **Prática da Fase 4:**
-- [ ] Proteger rotas com JWT e validação de payloads via Zod.
+- [ ] Proteger rotas com JWT (access token curto + refresh token com revogação) e validar payloads com Zod.
+- [ ] Testar autenticação (login válido/inválido, token expirado, refresh, token revogado, acesso negado a recurso de outro usuário) e validação Zod contra o banco de teste.
+- [ ] Adicionar rate limiting com Redis no login.
+- [ ] Medir uma rota de leitura (`EXPLAIN ANALYZE` + [autocannon](https://github.com/mcollina/autocannon)) e, se estiver lenta, adicionar cache com invalidação.
 - [ ] Gerar especificação OpenAPI/Swagger para os endpoints.
 - [ ] Anotar um checklist de segurança próprio em `./notas/04-apis-seguranca.md`.
 
@@ -130,21 +171,27 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 
 ## Fase 5: Testes Automatizados, Docker e CI/CD
 
-**Objetivo:** Garantir que as regras de negócio funcionam contra um banco real e empacotar a aplicação.
+**Objetivo:** Os testes Vitest já existem desde a Fase 2; aqui o foco é automatizar o banco de teste com Testcontainers, medir cobertura, rodar tudo em CI e publicar a aplicação.
 
-- [ ] **Testes Unitários e de Integração**
-  - Moderno/rápido com ESM: [Vitest Guide](https://vitest.dev/guide/)
-  - Amplamente pedido em vagas: [Jest Getting Started](https://jestjs.io/docs/getting-started)
+**Prazo estimado:** 4–5 semanas
+
+- [ ] **Cobertura de testes (`vitest --coverage`, meta mínima de 70% nas regras de negócio)**
+  - Jest: só conhecer a sintaxe (muito parecida com Vitest), pois aparece em vagas. Vitest continua sendo a única ferramenta usada: [Jest Getting Started](https://jestjs.io/docs/getting-started)
 - [ ] **Testes com Banco Real em Contêiner**
   - Estudar em: [Testcontainers para Node.js](https://testcontainers.com/guides/getting-started-with-testcontainers-for-nodejs/)
 - [ ] **Conteinerização (Dockerfile e `docker-compose.yml` para API + Postgres + Redis)**
   - Estudar em: [Docker Learn](https://docs.docker.com/learn/)
 - [ ] **CI/CD Básico (rodar lint e testes automaticamente a cada `push` / PR)**
   - Estudar em: [GitHub Actions Docs](https://docs.github.com/en/actions)
+- [ ] **Deploy em produção (segredos no painel do provedor, health check, PostgreSQL e Redis gerenciados)**
+  - Opções: [Render](https://render.com/docs), [Fly.io](https://fly.io/docs/), [Railway](https://docs.railway.com/)
 
 **Prática da Fase 5:**
 - [ ] Criar `Dockerfile` + `docker-compose.yml` subindo API, PostgreSQL e Redis com um comando.
+- [ ] Substituir o banco de teste manual por Testcontainers e rodar a suíte de integração contra PostgreSQL real.
 - [ ] Configurar workflow no `.github/workflows/` para rodar os testes automaticamente.
+- [ ] Exibir relatório de cobertura no CI.
+- [ ] Publicar a API com URL pública, PostgreSQL e Redis gerenciados.
 - [ ] Registrar comandos essenciais em `./notas/05-testes-docker.md`.
 
 ---
@@ -153,16 +200,19 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 
 **Objetivo:** Ter 1 projeto completo no GitHub que prove maturidade de engenharia para recrutadores.
 
+**Prazo estimado:** 5–6 semanas
+
 Ideia sugerida: **API de Gestão de Assinaturas**, **Sistema de Controle Financeiro Multiusuário** ou **Backend de Pedidos/Reservas**.
 
-- [ ] Node.js 24/26 LTS + TypeScript (`strict: true`) + Express 5 ou Fastify
+- [ ] Node.js 24 LTS + TypeScript (`strict: true`) + Express 5
 - [ ] PostgreSQL (Drizzle ou Prisma) com migrações versionadas
 - [ ] Autenticação JWT + senhas com Argon2 ou bcrypt + controle de acesso no servidor
 - [ ] Validação de entrada com Zod e tratamento padronizado de erros
 - [ ] Redis para cache e *rate limiting*
 - [ ] Documentação OpenAPI/Swagger funcional
-- [ ] Testes automatizados (Vitest ou Jest) + banco real via Testcontainers
+- [ ] Testes automatizados com Vitest (cobertura ≥ 70% nas regras de negócio) + banco real via Testcontainers
 - [ ] Docker Compose + GitHub Actions funcionando
+- [ ] Deploy em produção com URL pública no README
 - [ ] Logs estruturados e `README.md` profissional (arquitetura, decisões técnicas e como rodar)
 
 ---
