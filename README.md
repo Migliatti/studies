@@ -55,10 +55,18 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
 **Carga:** ~2h/semana (2–3 exercícios) durante todas as fases, já contada no ritmo do topo.
 
 - [ ] Arrays, strings e hash maps
+  - Estudar em: [javascript.info — Arrays](https://javascript.info/array), [Strings](https://javascript.info/string) e [Map e Set](https://javascript.info/map-set)
+  - Teoria (custo das operações): [Hello Algo — Hashing](https://www.hello-algo.com/en/chapter_hashing/)
 - [ ] Pilhas e filas
+  - Estudar em: [Hello Algo — Stack and Queue](https://www.hello-algo.com/en/chapter_stack_and_queue/)
 - [ ] Recursão
+  - Estudar em: [javascript.info — Recursion and stack](https://javascript.info/recursion)
 - [ ] Ordenação e busca binária
+  - Estudar em: [Hello Algo — Sorting](https://www.hello-algo.com/en/chapter_sorting/) e [Binary Search](https://www.hello-algo.com/en/chapter_searching/binary_search/)
+  - Visualizar passo a passo: [VisuAlgo](https://visualgo.net/en)
 - [ ] Noção de Big-O
+  - Estudar em: [Hello Algo — Complexity Analysis](https://www.hello-algo.com/en/chapter_computational_complexity/)
+  - Tabela de consulta: [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
   - Praticar em: [Beecrowd](https://judge.beecrowd.com/), [LeetCode](https://leetcode.com/), [NeetCode Roadmap](https://neetcode.io/roadmap)
 - [ ] Registrar padrões resolvidos em `./notas/00-logica.md`.
 
