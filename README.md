@@ -124,7 +124,7 @@ Como o uso de IA virou linha de base no mercado, mas muitas entrevistas ainda te
   - Praticar no navegador: [SQLBolt](https://sqlbolt.com/)
 - [ ] **PostgreSQL (instalação, criação de tabelas, chaves estrangeiras, migrações)**
   - Estudar em: [Tutorial Oficial do PostgreSQL](https://www.postgresql.org/docs/current/tutorial.html)
-  - Rodar localmente com o instalador oficial ou `docker run --name pg -e POSTGRES_PASSWORD=postgres -p 5432:5432 -d postgres` (no Windows: Docker Desktop com WSL2)
+  - Rodar localmente com o instalador oficial ou `docker run --name pg -e POSTGRES_PASSWORD=postgres -p 127.0.0.1:5432:5432 -d postgres` (no Windows: Docker Desktop com WSL2)
 - [ ] **ORM / Query Builder em TypeScript (escolher 1)**
   - Foco em controle SQL e leveza: [Drizzle ORM com PostgreSQL](https://orm.drizzle.team/docs/get-started-postgresql)
   - Foco em schema-first e abstração: [Prisma ORM Docs](https://www.prisma.io/docs)
