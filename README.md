@@ -217,6 +217,30 @@ Ideia sugerida: **API de Gestão de Assinaturas**, **Sistema de Controle Finance
 
 ---
 
+## Certificações e Badges
+
+> Na minha avaliação, complementam o aprendizado e o portfólio; a entrevista ainda testa se eu sei explicar o que fiz. Esta seção, como a Trilha Paralela, vale em todas as fases e **não define a fase atual** — os checkboxes daqui não contam como pendência de nenhuma fase, mesmo os marcados com "Fase N" ou "Qualquer fase".
+>
+> Levantamento feito em 16/12/2026. Conversão ilustrativa: dólar PTAX de 11/12/2026 (≈ R$ 5,74) + IOF 3,5% ≈ **R$ 5,94 por US$**; o valor cobrado no cartão pode variar. **Reconferir preço, regras e status no site oficial antes de se inscrever ou pagar.**
+
+### Badges gratuitos
+
+- [ ] **Fase 1 — [LFS101: Introduction to Linux](https://training.linuxfoundation.org/training/introduction-to-linux/)** (Linux Foundation) — badge com prova final, segundo a [página do badge no Credly](https://www.credly.com/org/the-linux-foundation/badge/lfs101-introduction-to-linux) em 16/12/2026.
+- [ ] **Fase 1 — Claude Code in Action / Claude Code 101** (Anthropic Academy) — catálogo em [anthropic.com/learn](https://anthropic.com/learn).
+- [ ] **Fase 2 — Building with the Claude API** (Anthropic Academy) — catálogo em [anthropic.com/learn](https://anthropic.com/learn).
+- [ ] **Fase 4 — [Postman API Fundamentals Student Expert](https://www.postman.com/student-program)** (Postman) — status do curso e emissão do badge não verificados em 16/12/2026; conferir na página oficial.
+- [ ] **Fase 4 — Introduction to MCP** (Anthropic Academy) — catálogo em [anthropic.com/learn](https://anthropic.com/learn).
+- [ ] **Qualquer fase — [freeCodeCamp: Back End Development and APIs](https://www.freecodecamp.org/learn)** — conteúdo atual não verificado em 16/12/2026; conferir se o currículo está completo.
+
+### Certificações com prova
+
+- [ ] **Fase 1 — [GitHub Foundations (GH-900)](https://learn.microsoft.com/credentials/certifications/github-foundations)** — US$ 49 na [página de inscrição do GitHub](https://examregistration.github.com/exam/GHF) em 16/12/2026 (≈ R$ 291); a Microsoft Learn informa que o preço varia por país. Isenção para estudante do GitHub Education anunciada no [GitHub Blog](https://github.blog/news-insights/company-news/students-start-building-your-skills-with-the-github-foundations-certification/) — conferir se ainda vale.
+- [ ] **Fase 5 — [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/)** — US$ 100 segundo o [FAQ de certificação da AWS](https://aws.amazon.com/certification/faq/) (≈ R$ 594).
+- [ ] **Depois do projeto final — [OpenJS Node.js Application Developer (JSNAD)](https://training.linuxfoundation.org/certification/jsnad)** — status e preço atuais não verificados em 16/12/2026 (último preço visto em fonte não oficial: ~US$ 375 ≈ R$ 2.228); conferir na página oficial.
+- [ ] **Opcional — Claude Certified Architect – Foundations** — US$ 125 em fontes não oficiais (≈ R$ 743); elegibilidade não verificada em 16/12/2026 (pode exigir vínculo com o Claude Partner Network); conferir no [FAQ de certificações da Anthropic](https://anthropic-partners.skilljar.com/page/faq-certifications).
+
+---
+
 ## O Que Adiar (Pós-Primeira Vaga / Nível Pleno)
 
 Não tente aprender tudo abaixo antes de concluir as Fases 1 a 5:
