@@ -2,7 +2,7 @@
 
 Repositório pessoal de estudos de automação e operações com IA (Python, SQL e n8n). O [README.md](README.md) é a fonte de verdade para plano, fases e stack; este arquivo define **como o Claude age aqui**. Se divergirem sobre stack ou fases, vale o README; em regras de segurança, vale o mais restritivo.
 
-Ambiente: Windows 11 (PowerShell e Git Bash), Docker Desktop com WSL2.
+Ambiente: macOS.
 
 ## Idioma
 
