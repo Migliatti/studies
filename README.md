@@ -1,174 +1,185 @@
-# Roadmap de Estudos: Automação e Operações com IA
+# Roadmap de Estudos: Automação com IA em 12 Degraus
 
-Repositório pessoal para acompanhar meu progresso, registrar anotações e guardar projetos práticos.
+Meu caderno público de estudo: notas, exercícios e código do que estou aprendendo.
 
-> **Plano:** 12 semanas a 6h (72h, estimativa), de 04/01 a 28/03/2027, com duas semanas de folga até 11/04. A linguagem principal é Python, o custo obrigatório é zero e as fases 1 a 3 melhoram um projeto que já existe: o [n8n-support-triage](https://github.com/Migliatti/n8n-support-triage).
+> **Destino:** uma vaga de entrada em automação com IA. No fim da escada, um serviço pequeno vendido a alguém.
 >
-> **Regra de prazo:** se uma fase passar 50% do prazo, cortar escopo em vez de esticar.
+> **Como funciona:** é um projeto só, que cresce. Cada degrau melhora o programa do anterior e usa o que ele ensinou. Começo do zero, com cerca de 6h por semana e custo obrigatório zero.
 
-A grade anterior, de backend com TypeScript, está em [arquivo/backend.md](arquivo/backend.md).
+O projeto é um **classificador de pedidos**: ele lê o que as pessoas pedem e diz o que é urgente.
 
-| Fase | Quando | Horas | O que sai dela |
-| :--- | :--- | :--- | :--- |
-| 0. Aquecimento | 23/12 a 31/12 | blocos de 30 min | Um processo mapeado e lido por outra pessoa |
-| 1. Python para automação | 04/01 a 31/01 | 24h | Um script que testa a triagem e gera um relatório |
-| 2. SQL | 01/02 a 14/02 | 12h | Os chamados salvos em banco, com 5 perguntas respondidas |
-| 3. n8n confiável com IA | 15/02 a 07/03 | 18h | IA e regra fixa comparadas em 30 casos |
-| 4. Entrega para alguém | 08/03 a 28/03 | 18h | Uma automação pequena usada por uma pessoa durante uma semana |
+## A Escada
 
----
+| | Degrau | O que sai dele |
+| :--- | :--- | :--- |
+| | **Python** | |
+| 1 | Primeiro programa | Um pedido aparece na tela |
+| 2 | Decidir | O programa diz se o pedido é urgente |
+| 3 | Repetir | Ele faz isso com 10 pedidos |
+| 4 | Organizar | O mesmo programa, em partes com nome |
+| 5 | Guardar | Ele lê uma planilha e salva o resultado em outra |
+| 6 | Conversar com outro sistema | Os pedidos chegam à minha triagem no n8n |
+| | **Primeiro teste real** | |
+| 7 | Alguém usa | Uma pessoa usa o projeto por uma semana |
+| | **SQL** | |
+| 8 | Perguntar ao banco | Cinco perguntas respondidas |
+| 9 | Gravar no banco | Os pedidos ficam salvos pelo Python |
+| | **n8n com IA** | |
+| 10 | Automatizar | O fluxo roda sozinho e avisa quando quebra |
+| 11 | Pôr IA e medir | Descubro se a IA ganha da minha regra do degrau 2 |
+| | **Venda** | |
+| 12 | Cobrar por uma entrega | Um preço dito e uma resposta |
 
-## Como Vou Usar IA nos Estudos
+**Por que esta ordem:** Python ensina a pensar em passos, SQL guarda e pergunta, o n8n liga as partes, e a IA entra por último porque só dá para saber se ela ajuda comparando com algo mais simples.
 
-1. O primeiro rascunho de script, consulta, mapa e prompt é meu.
-2. A IA revisa, explica erro e sugere casos que faltaram.
-3. Nada entra no repositório se eu não souber explicar.
+## Regras da Escada
 
----
+1. **Para subir, duas provas:** explico o programa sem olhar e mudo uma regra dele sem IA.
+2. **O primeiro rascunho é meu.** A IA revisa, explica erros e sugere casos que faltaram. Nada entra aqui se eu não souber explicar.
+3. **Todo degrau termina no GitHub**, com três linhas: o que faz, como rodar e o que aprendi.
+4. **Data é alerta, não prazo.** Se passar da data, corto escopo ou peço ajuda. Não pulo degrau.
+5. **Só dados inventados neste repositório.** Dado real de alguém fica fora dele.
 
-## Fase 0: Aquecimento (23/12 a 31/12)
+| Alerta | Onde eu esperava estar |
+| :--- | :--- |
+| 14/02 | Degrau 6 pronto |
+| 21/02 | Degrau 7 pronto |
+| 07/03 | Degrau 9 pronto |
+| 28/03 | Degrau 11 pronto |
+| 11/04 | Degrau 12 pronto |
 
-**Objetivo:** ganhar o hábito com tarefas de 30 minutos.
+As datas são estimativa e contam a partir de 04/01/2027.
 
-- [ ] Mapear em até 10 linhas um processo que eu faço no dia a dia, sem IA, em `./notas/mapa-processo.md`
-  - 5 min: onde o processo começa e onde termina
-  - 12 min: até 10 passos; em cada um, quem faz, o que entra e o que sai
-  - 8 min: marcar o passo mais demorado, o que mais dá erro e um que eu não deixaria uma máquina decidir
-  - 5 min: mandar para uma pessoa e perguntar "o que você não entendeu?"
-- [ ] Ler o [tutorial de BPMN em português](https://lucid.co/pt/diagrama/bpmn/tutorial) (círculo é evento, retângulo é tarefa, losango é decisão)
-- [ ] Redesenhar o mapa no [editor do bpmn.io](https://demo.bpmn.io/)
-- [ ] Instalar o Python e rodar o primeiro exemplo do livro da fase 1
+## Material dos Degraus 1 a 6
 
-**Pronto quando:**
-- [ ] O desenho está neste repositório, alguém recebeu o mapa e o Python roda no meu computador.
+- **Base:** [Python do Coddy](https://coddy.tech/landing/pt/python), em português, grátis, com exercício no navegador. Só as seções "Fundamentos" e "Lógica e fluxo". A de orientação a objetos fica de fora.
+- **Se eu preferir vídeo:** [Python Mundo 1](https://www.cursoemvideo.com/curso/python-3-mundo-1/), do Curso em Vídeo, em português e grátis (o certificado é pago). Cobre os degraus 1 e 2.
+- **Consulta:** [Automate the Boring Stuff](https://automatetheboringstuff.com/3e), em inglês. Abro só o capítulo indicado no degrau.
 
----
-
-## Fase 1: Python para Automação (04/01 a 31/01, 24h)
-
-**Objetivo:** ler arquivo, chamar uma API e salvar o resultado, sem ajuda.
-
-**Recursos (grátis, em inglês):**
-- [Automate the Boring Stuff, 3ª edição](https://automatetheboringstuff.com/3e): só os capítulos 1 a 7, 10, 13 (a parte de `requests` e API) e 18
-- [Caderno de exercícios do livro](https://inventwithpython.com/automate3workbook/): só os desses capítulos
-
-**Ritmo:**
-- [ ] Semana 1: capítulos 1 a 4
-- [ ] Semana 2: capítulos 5, 6, 7 e 10
-- [ ] Semana 3: capítulos 13 e 18
-- [ ] Semana 4: entrega
-
-**Entrega:**
-- [ ] Um script que lê pedidos de um CSV, envia cada um ao webhook da triagem e salva as respostas em outro CSV
-
-**Pronto quando:**
-- [ ] Explico cada linha e mudo uma regra sem IA.
-
-**Em paralelo, até 31/01:**
-- [ ] Achar a pessoa da fase 4
+Uso uma base por vez. Trocar de curso no meio parece progresso e não é.
 
 ---
 
-## Fase 2: SQL (01/02 a 14/02, 12h)
+## Em Paralelo aos Degraus 1 a 6: Conversar
 
-**Objetivo:** guardar dados e responder perguntas com eles.
+Antes de construir para alguém, entender o problema de alguém. Sem oferecer solução.
 
-**Recursos:**
-- [SQLBolt](https://sqlbolt.com/): 18 lições com exercício no navegador, em inglês
-- [Neon](https://neon.com/pricing): Postgres com plano grátis permanente e sem cartão
-
-**Entrega:**
-- [ ] Os chamados da triagem gravados em duas tabelas ligadas
-- [ ] Cinco consultas respondidas (ex.: qual categoria mais estoura o prazo?)
-
-**Pronto quando:**
-- [ ] As cinco consultas estão neste repositório, escritas por mim, cada uma com a resposta em uma frase para leigo.
+- [ ] Conversar com 3 pessoas sobre uma tarefa repetitiva e chata que elas fazem
+- [ ] Em cada conversa, perguntar: como foi a última vez, quanto tempo levou, o que deu errado
+- [ ] Escolher o problema que **mais dói**, e não o mais divertido de programar
 
 ---
 
-## Fase 3: n8n Confiável com IA (15/02 a 07/03, 18h)
+## Degrau 1: Primeiro Programa
 
-**Objetivo:** pôr IA em um passo só e provar se ela ajuda.
+**Pergunta:** o que é um programa?
 
-**Recursos de n8n** (academia oficial, cadastro grátis, em inglês):
-- [ ] [Integrations: APIs & Connected Workflows](https://learn.n8n.io/courses/course-v1:n8n+N8N102+2026H2/about), 4 a 6h
-- [ ] [In Practice: AI, Testing & Best Practices](https://learn.n8n.io/courses/course-v1:n8n+N8N103+2026H2/about), 3 a 4h
+- [ ] Instalar o [Python](https://www.python.org/downloads/) e rodar um arquivo pelo terminal
+- [ ] Estudar variável, texto, número e `input` (Coddy, Fundamentos; livro, capítulo 1)
+- [ ] **Programa:** pergunta o nome e o pedido de alguém e mostra os dois em uma frase
+- [ ] Salvar no GitHub
 
-> Os dois cursos pedem uma instância acessível pela internet, e uma instalação local não é. O [teste grátis do n8n Cloud](https://docs.n8n.io/deploy/use-n8n-cloud/start-your-free-trial) dura 14 dias e cobre os dois: ativar só em 15/02.
+**Subo quando:** explico a diferença entre o texto `"5"` e o número `5`.
 
-**Recursos de IA** (grátis, em inglês):
-- [ ] [Building effective agents](https://www.anthropic.com/research/building-effective-agents), sobre usar a solução mais simples que funciona
-- [ ] [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals), 1h: fazer as aulas (a parte prática pede chave paga, e a entrega abaixo já cobre isso)
+## Degrau 2: Decidir
 
-**Entrega:**
-- [ ] Escrever 30 pedidos inventados e a classificação certa de cada um, antes de rodar
-- [ ] Comparar o acerto da regra atual com o da IA
-- [ ] Se a IA falhar, a regra assume; se ficar em dúvida, uma pessoa decide
-- [ ] Se o fluxo quebrar, eu recebo um aviso
+**Pergunta:** como o programa escolhe?
 
-**Pronto quando:**
-- [ ] O README da triagem mostra os dois percentuais de acerto e o que acontece em cada falha. Se a regra ganhar da IA, também vale: esse é o resultado.
+- [ ] Estudar comparação, `if`, `elif` e `else` (Coddy, Fundamentos; livro, capítulo 2)
+- [ ] Escrever em português a minha regra: o que faz um pedido ser urgente?
+- [ ] **Programa:** recebe um pedido e responde "urgente" ou "normal"
+- [ ] Achar um pedido que engana a regra e anotar
+
+**Subo quando:** digo, antes de rodar, o que o programa vai responder para três pedidos.
+
+> Guardar esta regra. No degrau 11 ela é a adversária da IA.
+
+## Degrau 3: Repetir
+
+**Pergunta:** como ele faz a mesma coisa muitas vezes?
+
+- [ ] Estudar lista e `for` (Coddy, Fundamentos; livro, capítulos 3 e 6)
+- [ ] **Programa:** classifica 10 pedidos de uma lista e conta quantos são urgentes
+
+**Subo quando:** acrescento o 11º pedido sem mexer no resto do código.
+
+## Degrau 4: Organizar
+
+**Pergunta:** como eu acho as coisas quando o programa cresce?
+
+- [ ] Estudar função e dicionário (Coddy, Fundamentos e Lógica e fluxo; livro, capítulos 4 e 7)
+- [ ] **Programa:** o mesmo do degrau 3, com cada pedido em um dicionário (nome, texto, urgência) e a regra dentro de uma função
+
+**Subo quando:** mudo a regra em um lugar só e o programa inteiro obedece.
+
+## Degrau 5: Guardar em Planilha
+
+**Pergunta:** como o resultado sobrevive quando o programa fecha?
+
+- [ ] Estudar arquivo e CSV ([documentação em português](https://docs.python.org/pt-br/3/library/csv.html); livro, capítulos 10 e 18)
+- [ ] **Programa:** lê 20 pedidos inventados de um CSV e salva outro com a coluna "urgência"
+- [ ] Testar com uma linha vazia e com um pedido sem nome
+
+**Subo quando:** abro o resultado no programa de planilhas e ele está certo, inclusive nas linhas estranhas.
+
+## Degrau 6: Conversar com Outro Sistema
+
+**Pergunta:** como dois programas trocam informação?
+
+- [ ] Explicar com um desenho: requisição, corpo (*body*), resposta e código de status
+- [ ] Rodar o n8n no meu computador com [`npx n8n`](https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm) (pede Node.js de 20.19 a 24.x) e abrir nele a [triagem](https://github.com/Migliatti/n8n-support-triage)
+- [ ] Estudar JSON, `requests` e tratamento de erro (Coddy, Lógica e fluxo; [guia do requests](https://requests.readthedocs.io/en/latest/user/quickstart/), em inglês; livro, capítulos 13 e 18)
+- [ ] **Programa:** lê o CSV, envia cada pedido à triagem e salva as respostas
+- [ ] Desligar o n8n no meio e fazer o programa avisar em vez de quebrar
+
+**Subo quando:** explico o caminho de um pedido, da planilha até a resposta, e o que acontece se a triagem estiver fora do ar.
+
+## Degrau 7: Alguém Usa
+
+**Pergunta:** isto serve para outra pessoa além de mim?
+
+- [ ] Escolher uma das 3 pessoas e uma tarefa pequena dela
+- [ ] **Antes de construir, medir:** quanto tempo a tarefa leva hoje, em pelo menos 3 vezes
+- [ ] Adaptar o projeto para essa tarefa. Se precisar de mais de um degrau novo, a tarefa é grande demais
+- [ ] Combinar como roda: a pessoa me manda a planilha, eu rodo no meu computador e devolvo. Não precisa de servidor
+- [ ] Deixar em uma semana de uso real e anotar o que ela estranhou
+- [ ] Medir o tempo de novo
+
+**Subo quando:** tenho o tempo antes, o tempo depois e uma lista do que a pessoa não entendeu. Se ela parou de usar, também subo, desde que eu saiba o motivo.
 
 ---
 
-## Fase 4: Entrega para Alguém (08/03 a 28/03, 18h)
+## Degraus 8 a 12, em Uma Linha
 
-**Objetivo:** resolver um problema pequeno de uma pessoa que está esperando.
+Detalho cada um quando chegar perto. O degrau 7 deve mudar alguma coisa aqui.
 
-**Recurso:** nenhum curso novo. Usar os mapas da fase 0 e a triagem como modelo.
+- [ ] **8. Perguntar ao banco:** consultas com `SELECT`, filtro, agrupamento e `JOIN`. Exercícios em português no [Coddy SQL](https://coddy.tech/landing/pt/sql) ou em inglês no [SQLBolt](https://sqlbolt.com/)
+- [ ] **9. Gravar no banco:** Python salvando no Postgres com `psycopg`, pelo [guia do Neon](https://neon.com/docs/guides/python), que tem plano grátis. A senha do banco nunca vai para o GitHub
+- [ ] **10. Automatizar:** o fluxo roda sozinho e avisa quando quebra. Cursos oficiais do n8n, em inglês: [N8N101](https://learn.n8n.io/courses/course-v1:n8n+N8N101+2026H2/about), [N8N102](https://learn.n8n.io/courses/course-v1:n8n+N8N102+2026H2/about) e [N8N103](https://learn.n8n.io/courses/course-v1:n8n+N8N103+2026H2/about)
+- [ ] **11. Pôr IA e medir:** 30 pedidos inventados, com a resposta certa escrita antes. Quem acerta mais, a IA ou a regra do degrau 2? Se a IA falhar, a regra assume; na dúvida, uma pessoa decide. Leitura: [Building effective agents](https://www.anthropic.com/research/building-effective-agents)
+- [ ] **12. Cobrar por uma entrega:** oferecer uma automação pequena, com preço, e registrar a resposta. Um "não" com motivo também completa o degrau. Antes de emitir nota, falar com um contador
 
-**Entrega:**
-- [ ] Mapa do processo antes e depois
-- [ ] Automação funcionando
-- [ ] Guia de uma página e explicação de 10 minutos para quem vai usar
-- [ ] Vídeo de 2 minutos para o portfólio, com dados inventados
+### Onde a automação roda
 
-**Pronto quando:**
-- [ ] A pessoa usou por uma semana sem mim do lado, e eu medi o tempo antes e depois. Se a primeira pessoa não topar, fazer para alguém da família ou um amigo.
-
----
-
-## Softskills: Uma Situação por Semana
-
-- [ ] **Janeiro, perguntar antes de construir:** entender o processo da pessoa sem oferecer solução
-- [ ] **Fevereiro, explicar para leigo:** contar um resultado técnico em três frases
-- [ ] **Março, avisar cedo:** dizer o que andou, o que travou e do que preciso
-
-Registrar em `./notas/softskills.md`, quatro linhas por vez:
-
-```markdown
-## Semana N: habilidade treinada
-- Situação:
-- O que eu fiz:
-- O que aconteceu:
-- O que faria diferente:
-```
-
-Nada de nome, empresa, cliente ou detalhe que deixe alguém se reconhecer. Se der para adivinhar quem é, não entra.
+| Quando | Onde | Atenção |
+| :--- | :--- | :--- |
+| Degraus 1 a 9 | Meu computador | Custo zero; só funciona com ele ligado |
+| Cursos do n8n, no degrau 10 | [Teste grátis do n8n Cloud](https://docs.n8n.io/deploy/use-n8n-cloud/start-your-free-trial) | Dura **14 dias**: ativar só no dia de começar os cursos e baixar os fluxos antes do fim |
+| Meu projeto, degraus 10 e 11 | n8n no meu computador | Não depende do teste grátis |
+| Degrau 12 | A definir com quem contratar | A hospedagem entra no preço, e a conta fica no nome da pessoa |
 
 ---
 
-## Custo
+## O Que Ficou de Fora
 
-Nada é obrigatório pagar. Para a IA da fase 3, a [Groq](https://console.groq.com/docs/rate-limits) tem plano grátis com cerca de 100 pedidos por dia na maioria dos modelos, o que cobre os 30 casos. A API da Claude fica como opção paga (compra mínima de US$ 5).
+- **Agentes autônomos, RAG, MCP e Docker:** só depois do degrau 11.
+- **Robô de atendimento no WhatsApp:** cobra por mensagem no canal oficial, arrisca bloqueio no não oficial e exige suporte constante.
+- **UiPath, Power Automate, Excel e Power BI:** se uma vaga ou uma pessoa pedir.
+- **Back-end:** a grade antiga está em [arquivo/backend.md](arquivo/backend.md). SQL, API e Git servem aos dois caminhos.
+- **Certificações pagas:** nenhuma por enquanto.
 
----
+## De Onde Veio Este Plano
 
-## O Que Ficou para Depois
+Em 24/12/2026 foram lidos 25 anúncios de vagas, 15 de automação e IA e 10 de desenvolvimento. Nos 15 de automação e IA, Python aparece em 11, n8n em 9, APIs em 9 e SQL em 8. Dez aceitam graduação em andamento e seis citam projetos próprios.
 
-- **UiPath e Power Automate:** o UiPath já tem [versão para Mac com chip Apple](https://docs.uipath.com/studio/standalone/2026.10/user-guide/studio-on-macos), com limites; o Power Automate para desktop [só roda em Windows](https://learn.microsoft.com/en-us/power-automate/desktop-flows/setup)
-- **Curso de processos da Enap:** [Análise e Melhoria de Processos](https://www.escolavirtual.gov.br/cursos/analise-e-melhoria-de-processos-2), grátis, em português, com certificado; são 20h
-- **Agentes autônomos, RAG e MCP:** só depois de um fluxo simples medido
-- **Excel e Power BI:** se fizerem falta
-- **Docker, testes automatizados e a grade de backend:** em [arquivo/backend.md](arquivo/backend.md)
-- **Certificações pagas:** nenhuma por enquanto
-
----
-
-## Referências do Plano
-
-Os roteiros comparados repetem a mesma ordem: escolher um processo real, mapear, automatizar sem IA, pôr IA em um passo, testar as falhas e manter aprovação humana. Por isso o projeto começa na semana 1, e não depois dos cursos.
-
-- Roteiros: [Barcelona Code School](https://dev.to/bcncodeschool/how-to-become-an-ai-automation-engineer-56g0), [Scaler](https://www.scaler.com/blog/ai-automation-roadmap/) (os dois vendem curso) e [KDnuggets](https://www.kdnuggets.com/automations-with-n8n-a-self-study-roadmap)
-- Relato de quem trabalha com isso: na [comunidade do n8n](https://community.n8n.io/t/how-do-you-get-good-at-n8n-when-every-client-uses-different-tools/321893), o conselho é dominar API e tratamento de falhas, não decorar ferramenta
-- Operações com IA: a [Rework](https://resources.rework.com/insights/ai-workforce-transformation/first-ai-ops-manager-hire-100-person-company) descreve um papel de processo, treinamento e medição; daí o guia e a explicação da fase 4
+A amostra é pequena e quase toda da Grande São Paulo. Serve para escolher uma direção, não para prever contratação. Vale reler uns 15 anúncios a cada três meses e corrigir a rota.
