@@ -127,7 +127,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 **Pergunta:** como dois programas trocam informação?
 
 - [ ] Explicar com um desenho: requisição, corpo (*body*), resposta e código de status
-- [ ] Rodar o n8n no meu computador com [`npx n8n`](https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm) (pede Node.js de 20.19 a 24.x) e abrir nele a [triagem](https://github.com/Migliatti/n8n-support-triage)
+- [ ] Rodar o n8n no meu computador com [`npx n8n@2.48.5 start`](https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm), sem Docker, e importar e publicar nele a [triagem](https://github.com/Migliatti/n8n-support-triage). Versão testada no Mac em 24/12/2026: pedido válido volta 201 e inválido volta 400. A documentação pede Node.js de 20.19 a 24.x
 - [ ] Estudar JSON, `requests` e tratamento de erro (Coddy, Lógica e fluxo; [guia do requests](https://requests.readthedocs.io/en/latest/user/quickstart/), em inglês; livro, capítulos 13 e 18)
 - [ ] **Programa:** lê o CSV, envia cada pedido à triagem e salva as respostas
 - [ ] Desligar o n8n no meio e fazer o programa avisar em vez de quebrar
