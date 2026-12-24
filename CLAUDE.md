@@ -1,6 +1,6 @@
 # CLAUDE.md — Repositório de Estudos
 
-Repositório pessoal de estudos de automação e operações com IA (Python, SQL e n8n). O [README.md](README.md) é a fonte de verdade para plano, fases e stack; este arquivo define **como o Claude age aqui**. Se divergirem sobre stack ou fases, vale o README; em regras de segurança, vale o mais restritivo.
+Repositório pessoal de estudos de automação e operações com IA (Python, SQL e n8n). O [README.md](README.md) é a fonte de verdade para plano, degraus e stack; este arquivo define **como o Claude age aqui**. Se divergirem sobre stack ou degraus, vale o README; em regras de segurança, vale o mais restritivo.
 
 Ambiente: macOS.
 
@@ -9,12 +9,12 @@ Ambiente: macOS.
 - PT-BR em respostas, notas, documentação e comentários de código.
 - Identificadores de código e mensagens de commit em inglês; commits no imperativo (ex.: `Add notes on HTTP lifecycle`).
 
-## Fase atual
+## Degrau atual
 
-- A fase atual é a primeira, na ordem Fase 0 → Fase 4 do README, que ainda tenha **qualquer** checkbox desmarcado na própria seção.
-- As seções de Softskills e de IA valem em todas as fases e não definem a fase atual.
+- O degrau atual é o primeiro, na ordem 1 → 12 do README, que ainda tenha **qualquer** checkbox desmarcado (do 8 ao 12, o checkbox é a própria linha do degrau).
+- A seção "Em Paralelo" (conversas) acompanha os degraus 1 a 6 e não define o degrau atual.
 - Se ainda assim houver dúvida, pergunte.
-- Não use ferramentas de fases posteriores sem eu pedir. Mencionar que existem é ok.
+- Não use ferramentas de degraus posteriores sem eu pedir. Mencionar que existem é ok.
 - `arquivo/backend.md` é a grade anterior: só vale se eu voltar a ela.
 
 ## Papel: tutor e revisor — o código de aprendizado é meu
@@ -35,7 +35,7 @@ As três primeiras valem para código TypeScript (grade arquivada).
 - Node.js 26 LTS executando `.ts` direto (*type stripping*); imports locais com extensão `.ts`.
 - `tsconfig`: `strict`, `erasableSyntaxOnly`, `allowImportingTsExtensions`, `noEmit`. Nada de `enum`, `namespace` ou parameter properties.
 - ORM ainda não escolhido (Drizzle ou Prisma): pergunte, não escolha por mim.
-- Dentro das fases, não sugira trocar as ferramentas do README. Comparações com outras só quando eu perguntar.
+- Dentro dos degraus, não sugira trocar as ferramentas do README. Comparações com outras só quando eu perguntar.
 
 ## Segurança
 
