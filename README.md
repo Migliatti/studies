@@ -4,7 +4,7 @@ Meu caderno público de estudo: notas, exercícios e código do que estou aprend
 
 > **Destino:** uma vaga de entrada em automação com IA. No fim da escada, um serviço pequeno vendido a alguém.
 >
-> **Como funciona:** é um projeto só, que cresce. Cada degrau melhora o programa do anterior e usa o que ele ensinou. Começo do zero, com cerca de 6h por semana e custo obrigatório zero.
+> **Como funciona:** é um projeto só, que cresce. Cada degrau melhora o programa do anterior e usa o que ele ensinou. Começo do zero, com cerca de 6h por semana e custo obrigatório zero. O README é um norte: os degraus e o "Subo quando" ficam; o caminho entre eles muda conforme a sessão, em arquivo ou em conversa.
 
 O projeto é um **classificador de pedidos**: ele lê o que as pessoas pedem e diz o que é urgente.
 
@@ -34,11 +34,12 @@ O projeto é um **classificador de pedidos**: ele lê o que as pessoas pedem e d
 
 ## Regras da Escada
 
-1. **Para subir, duas provas:** explico o programa sem olhar e mudo uma regra dele sem IA.
+1. **Para subir:** o "Subo quando" do degrau, e, em todo degrau, explico o programa sem olhar e mudo uma regra dele sem IA. Se o "Subo quando" já pedir uma dessas provas, ela conta uma vez só. Vale em qualquer modo de estudo.
 2. **O primeiro rascunho é meu.** A IA revisa, explica erros e sugere casos que faltaram. Nada entra aqui se eu não souber explicar.
 3. **Todo degrau termina no GitHub**, com três linhas: o que faz, como rodar e o que aprendi.
 4. **Data é alerta, não prazo.** Se passar da data, corto escopo ou peço ajuda. Não pulo degrau.
 5. **Só dados inventados neste repositório.** Dado real de alguém fica fora dele.
+6. **O degrau fica pronto** quando o programa funciona, o "Subo quando" está cumprido e as duas provas da regra 1 foram feitas. As caixas são roteiro: não precisam estar todas marcadas.
 
 | Alerta | Onde eu esperava estar |
 | :--- | :--- |
@@ -52,9 +53,8 @@ As datas são estimativa e contam a partir de 04/01/2027.
 
 ## Material dos Degraus 1 a 6
 
-- **Base:** [Python do Coddy](https://coddy.tech/landing/pt/python), em português, grátis, com exercício no navegador. Só as seções "Fundamentos" e "Lógica e fluxo". A de orientação a objetos fica de fora.
-- **Se eu preferir vídeo:** [Python Mundo 1](https://www.cursoemvideo.com/curso/python-3-mundo-1/), do Curso em Vídeo, em português e grátis (o certificado é pago). Cobre os degraus 1 e 2.
-- **Consulta:** [Automate the Boring Stuff](https://automatetheboringstuff.com/3e), em inglês. Abro só o capítulo indicado no degrau.
+- **Base:** exercícios da sessão, em arquivo (`exercicios/degrau-NN/`) ou em conversa, buscados em fonte oficial ou confiável antes de cada sessão. O arquivo traz o enunciado e o link da fonte no topo.
+- **Reserva:** [Python do Coddy](https://coddy.tech/landing/pt/python), [Python Mundo 1](https://www.cursoemvideo.com/curso/python-3-mundo-1/), do Curso em Vídeo, e [Automate the Boring Stuff](https://automatetheboringstuff.com/3e), em inglês. Entram só quando o exercício da sessão não bastar.
 
 Uso uma base por vez. Trocar de curso no meio parece progresso e não é.
 
@@ -75,7 +75,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 **Pergunta:** o que é um programa?
 
 - [x] Instalar o [Python](https://www.python.org/downloads/) e rodar um arquivo pelo terminal
-- [ ] Estudar variável, texto, número e `input` (Coddy, Fundamentos; livro, capítulo 1)
+- [ ] Estudar variável, texto, número e `input` (exercícios da sessão)
 - [x] **Programa:** pergunta o nome e o pedido de alguém e mostra os dois em uma frase
 - [x] Salvar no GitHub
 
@@ -85,7 +85,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 **Pergunta:** como o programa escolhe?
 
-- [ ] Estudar comparação, `if`, `elif` e `else` (Coddy, Fundamentos; livro, capítulo 2)
+- [ ] Estudar comparação, `if`, `elif` e `else` (exercícios da sessão)
 - [ ] Escrever em português a minha regra: o que faz um pedido ser urgente?
 - [ ] **Programa:** recebe um pedido e responde "urgente" ou "normal"
 - [ ] Achar um pedido que engana a regra e anotar
@@ -98,7 +98,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 **Pergunta:** como ele faz a mesma coisa muitas vezes?
 
-- [ ] Estudar lista e `for` (Coddy, Fundamentos; livro, capítulos 3 e 6)
+- [ ] Estudar lista e `for` (exercícios da sessão)
 - [ ] **Programa:** classifica 10 pedidos de uma lista e conta quantos são urgentes
 
 **Subo quando:** acrescento o 11º pedido sem mexer no resto do código.
@@ -107,7 +107,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 **Pergunta:** como eu acho as coisas quando o programa cresce?
 
-- [ ] Estudar função e dicionário (Coddy, Fundamentos e Lógica e fluxo; livro, capítulos 4 e 7)
+- [ ] Estudar função e dicionário (exercícios da sessão)
 - [ ] **Programa:** o mesmo do degrau 3, com cada pedido em um dicionário (nome, texto, urgência) e a regra dentro de uma função
 
 **Subo quando:** mudo a regra em um lugar só e o programa inteiro obedece.
@@ -116,7 +116,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 **Pergunta:** como o resultado sobrevive quando o programa fecha?
 
-- [ ] Estudar arquivo e CSV ([documentação em português](https://docs.python.org/pt-br/3/library/csv.html); livro, capítulos 10 e 18)
+- [ ] Estudar arquivo e CSV (exercícios da sessão; [documentação em português](https://docs.python.org/pt-br/3/library/csv.html))
 - [ ] **Programa:** lê 20 pedidos inventados de um CSV e salva outro com a coluna "urgência"
 - [ ] Testar com uma linha vazia e com um pedido sem nome
 
@@ -128,7 +128,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 - [ ] Explicar com um desenho: requisição, corpo (*body*), resposta e código de status
 - [ ] Rodar o n8n no meu computador com [`npx n8n@2.48.5 start`](https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm), sem Docker, e importar e publicar nele a [triagem](https://github.com/Migliatti/n8n-support-triage). Versão testada no Mac em 24/12/2026: pedido válido volta 201 e inválido volta 400. A documentação pede Node.js de 20.19 a 24.x
-- [ ] Estudar JSON, `requests` e tratamento de erro (Coddy, Lógica e fluxo; [guia do requests](https://requests.readthedocs.io/en/latest/user/quickstart/), em inglês; livro, capítulos 13 e 18)
+- [ ] Estudar JSON, `requests` e tratamento de erro (exercícios da sessão; [guia do requests](https://requests.readthedocs.io/en/latest/user/quickstart/), em inglês)
 - [ ] **Programa:** lê o CSV, envia cada pedido à triagem e salva as respostas
 - [ ] Desligar o n8n no meio e fazer o programa avisar em vez de quebrar
 
@@ -153,7 +153,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 Detalho cada um quando chegar perto. O degrau 7 deve mudar alguma coisa aqui.
 
-- [ ] **8. Perguntar ao banco:** consultas com `SELECT`, filtro, agrupamento e `JOIN`. Exercícios em português no [Coddy SQL](https://coddy.tech/landing/pt/sql) ou em inglês no [SQLBolt](https://sqlbolt.com/)
+- [ ] **8. Perguntar ao banco:** consultas com `SELECT`, filtro, agrupamento e `JOIN`. Exercícios da sessão, em fonte confiável (por exemplo [SQLBolt](https://sqlbolt.com/), em inglês). Reserva em português: [Coddy SQL](https://coddy.tech/landing/pt/sql)
 - [ ] **9. Gravar no banco:** Python salvando no Postgres com `psycopg`, pelo [guia do Neon](https://neon.com/docs/guides/python), que tem plano grátis. A senha do banco nunca vai para o GitHub
 - [ ] **10. Automatizar:** o fluxo roda sozinho e avisa quando quebra. Cursos oficiais do n8n, em inglês: [N8N101](https://learn.n8n.io/courses/course-v1:n8n+N8N101+2026H2/about), [N8N102](https://learn.n8n.io/courses/course-v1:n8n+N8N102+2026H2/about) e [N8N103](https://learn.n8n.io/courses/course-v1:n8n+N8N103+2026H2/about)
 - [ ] **11. Pôr IA e medir:** 30 pedidos inventados, com a resposta certa escrita antes. Quem acerta mais, a IA ou a regra do degrau 2? Se a IA falhar, a regra assume; na dúvida, uma pessoa decide. Leitura: [Building effective agents](https://www.anthropic.com/research/building-effective-agents)

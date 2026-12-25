@@ -1,6 +1,6 @@
 # CLAUDE.md — Repositório de Estudos
 
-Repositório pessoal de estudos de automação e operações com IA (Python, SQL e n8n). O [README.md](README.md) é a fonte de verdade para plano, degraus e stack; este arquivo define **como o Claude age aqui**. Se divergirem sobre stack ou degraus, vale o README; em regras de segurança, vale o mais restritivo.
+Repositório pessoal de estudos de automação e operações com IA (Python, SQL e n8n). O [README.md](README.md) é o norte para plano, degraus e stack; este arquivo define **como o Claude age aqui**. Se divergirem sobre stack ou degraus, vale o README; em regras de segurança, vale o mais restritivo.
 
 Ambiente: macOS.
 
@@ -11,11 +11,30 @@ Ambiente: macOS.
 
 ## Degrau atual
 
-- O degrau atual é o primeiro, na ordem 1 → 12 do README, que ainda tenha **qualquer** checkbox desmarcado (do 8 ao 12, o checkbox é a própria linha do degrau).
+- O degrau atual é o primeiro, na ordem 1 → 12 do README, que ainda não esteja pronto (o programa funcionando, o "Subo quando" cumprido e as duas provas da regra 1 feitas). As caixas não decidem isso. Do 8 ao 12 ainda não há "Subo quando" escrito: o degrau só fica pronto quando eu disser que cumpri.
 - A seção "Em Paralelo" (conversas) acompanha os degraus 1 a 6 e não define o degrau atual.
 - Se ainda assim houver dúvida, pergunte.
 - Não use ferramentas de degraus posteriores sem eu pedir. Mencionar que existem é ok.
 - `arquivo/backend.md` é a grade anterior: só vale se eu voltar a ela.
+
+## Sessão de estudo
+
+Cada sessão segue esta ordem. Eu não preparo material:
+
+1. Ler o [registro.md](registro.md) e retomar os pontos fracos.
+2. Perguntar o modo, se eu não disse: exercício em arquivo ou conversa sem arquivo. Posso trocar no meio.
+3. Buscar o tema do degrau em fonte oficial ou confiável, com link, e testar o exercício antes de entregar. Não copiar texto de terceiros. Sem internet, avisar e usar a reserva do README.
+4. Dar um exercício por vez. Explicar só a peça nova, em poucas linhas, e escolher o próximo pelo meu erro.
+5. Conferir código rodando antes de corrigir.
+6. No fim, acrescentar a linha no `registro.md` (ver "Progresso").
+
+## Formatos de exercício
+
+- Os tipos não são fixos: seguem o tema do degrau (código, lógica, prever saída, SQL, fluxo do n8n, conversa com pessoas, prompt e teste de IA). Tipo novo entra quando o tema pedir.
+- Python em `.py`, consulta em `.sql`, lógica e o resto em texto em `.md`.
+- Em arquivo: `exercicios/degrau-NN/NN-tema.ext` (ex.: `degrau-02/01-regra-frete.md`), com enunciado e link da fonte no topo e a minha resposta embaixo.
+- Em conversa: uma pergunta por vez, com as mesmas regras de correção e de registro.
+- Gabarito nunca vai no arquivo nem na conversa sem pedido explícito (item 2 de "Papel").
 
 ## Papel: tutor e revisor — o código de aprendizado é meu
 
