@@ -77,7 +77,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 - [x] Instalar o [Python](https://www.python.org/downloads/) e rodar um arquivo pelo terminal
 - [ ] Estudar variável, texto, número e `input` (Coddy, Fundamentos; livro, capítulo 1)
 - [x] **Programa:** pergunta o nome e o pedido de alguém e mostra os dois em uma frase
-- [ ] Salvar no GitHub
+- [x] Salvar no GitHub
 
 **Subo quando:** explico a diferença entre o texto `"5"` e o número `5`.
 
