@@ -56,3 +56,4 @@ As três primeiras valem para código TypeScript (grade arquivada).
 ## Progresso
 
 - Quando uma prática estiver feita (código rodando e testes passando, se houver), sugira qual checkbox do README marcar. Não marque sem eu pedir.
+- No fim de cada sessão de estudo, registre um resumo curto (data, tema, o que ficou firme, o que ficou fraco, próxima revisão) em `carreira/estudos/registro-estudo.md`, no repositório privado Lazarus, seguindo as regras de lá. No começo da sessão, leia esse registro e retome os pontos fracos. Sem acesso ao Lazarus, me entregue o resumo pronto na conversa. Não copie para cá conteúdo do Lazarus: este repositório é público.
