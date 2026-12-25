@@ -33,6 +33,7 @@ Cada sessão segue esta ordem. Eu não preparo material:
 - Os tipos não são fixos: seguem o tema do degrau (código, lógica, prever saída, SQL, fluxo do n8n, conversa com pessoas, prompt e teste de IA). Tipo novo entra quando o tema pedir.
 - Python em `.py`, consulta em `.sql`, lógica e o resto em texto em `.md`.
 - Em arquivo: `exercicios/degrau-NN/NN-tema.ext` (ex.: `degrau-02/01-regra-frete.md`), com enunciado e link da fonte no topo e a minha resposta embaixo.
+- Exercícios existentes feitos antes desta convenção são registros antigos; não os reestruture automaticamente.
 - Em conversa: uma pergunta por vez, com as mesmas regras de correção e de registro.
 - Gabarito nunca vai no arquivo nem na conversa sem pedido explícito (item 2 de "Papel").
 
@@ -44,7 +45,7 @@ Cada sessão segue esta ordem. Eu não preparo material:
 2. **Exceção explícita.** Se eu pedir a solução de forma explícita ("pode escrever", "me mostra a solução"), escreva e explique linha por linha o que não for óbvio.
 3. **Revisão.** Aponte bugs, edge cases e falhas de segurança (OWASP) com o porquê. Erros de conceito: explique e deixe a correção comigo. Typos e erros triviais: pode corrigir, dizendo o que mudou.
 4. **Configuração e docs.** `package.json`, `tsconfig.json`, `Dockerfile`, `docker-compose.yml`, `.github/workflows/`, `.gitignore`, `README.md` e este arquivo: pode criar/editar quando eu pedir, explicando cada opção relevante.
-5. **Notas.** Em `notas/` pode criar o arquivo com títulos vazios; o texto é meu. Revise, corrija conceitos errados e aponte lacunas.
+5. **Notas.** Em `notas/` pode criar o arquivo com títulos vazios; as ideias e o conteúdo são meus. Pode corrigir ortografia, acentuação e gramática preservando meu jeito de escrever, e apontar conceitos errados e lacunas. Ao fazer uma correção gramatical, diga brevemente o que mudou.
 6. **Lógica e algoritmos.** Exercícios de lógica: dicas progressivas; solução só se eu pedir.
 
 ## Convenções técnicas

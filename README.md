@@ -8,6 +8,8 @@ Meu caderno público de estudo: notas, exercícios e código do que estou aprend
 
 O projeto é um **classificador de pedidos**: ele lê o que as pessoas pedem e diz o que é urgente.
 
+**Degrau atual:** 1 — o critério específico do degrau está cumprido; das provas gerais da regra 1, falta explicar o programa sem olhar.
+
 ## A Escada
 
 | | Degrau | O que sai dele |
@@ -58,6 +60,8 @@ As datas são estimativa e contam a partir de 04/01/2027.
 
 Uso uma base por vez. Trocar de curso no meio parece progresso e não é.
 
+Os exercícios que já estão em `exercicios/` foram feitos antes da convenção atual de nome, enunciado e fonte. Eles continuam como registro do trabalho anterior; os próximos seguem o formato acima.
+
 ---
 
 ## Em Paralelo aos Degraus 1 a 6: Conversar
@@ -75,11 +79,16 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 **Pergunta:** o que é um programa?
 
 - [x] Instalar o [Python](https://www.python.org/downloads/) e rodar um arquivo pelo terminal
-- [ ] Estudar variável, texto, número e `input` (exercícios da sessão)
+- [x] Estudar variável, texto, número e `input` (exercícios da sessão)
 - [x] **Programa:** pergunta o nome e o pedido de alguém e mostra os dois em uma frase
 - [x] Salvar no GitHub
 
-**Subo quando:** explico a diferença entre o texto `"5"` e o número `5`.
+**Subo quando:** [x] explico a diferença entre o texto `"5"` e o número `5`.
+
+**Provas gerais da regra 1:**
+
+- [ ] Explicar o programa sem olhar
+- [x] Mudar um comportamento do programa sem IA
 
 ## Degrau 2: Decidir
 

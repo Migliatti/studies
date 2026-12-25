@@ -2,6 +2,8 @@
 
 Anotações sobre lógica e afins.
 
+> Trilha paralela de lógica e estruturas de dados. Alguns exemplos podem usar JavaScript; isso não muda a stack principal do plano atual.
+
 ## Arrays, strings e hash maps
 
 ### Arrays (vetores)
