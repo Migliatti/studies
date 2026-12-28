@@ -8,7 +8,7 @@ Meu caderno público de estudo: notas, exercícios e código do que estou aprend
 
 O projeto é um **classificador de pedidos**: ele lê o que as pessoas pedem e diz o que é urgente.
 
-**Degrau atual:** 1 — o critério específico do degrau está cumprido; das provas gerais da regra 1, falta explicar o programa sem olhar.
+**Degrau atual:** 2 — Decidir. O degrau 1 ficou pronto em 28/12/2026.
 
 ## A Escada
 
@@ -87,7 +87,7 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 **Provas gerais da regra 1:**
 
-- [ ] Explicar o programa sem olhar
+- [x] Explicar o programa sem olhar
 - [x] Mudar um comportamento do programa sem IA
 
 ## Degrau 2: Decidir
