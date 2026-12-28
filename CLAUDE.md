@@ -37,6 +37,16 @@ Cada sessão segue esta ordem. Eu não preparo material:
 - Em conversa: uma pergunta por vez, com as mesmas regras de correção e de registro.
 - Gabarito nunca vai no arquivo nem na conversa sem pedido explícito (item 2 de "Papel").
 
+## Método de prática
+
+Em teste por três sessões a partir de 28/12/2026. No fim da terceira, pergunte se as regras ficam, mudam ou saem. Ideias adaptadas do [LearnHarness](https://github.com/amosblomqvist/learnharness).
+
+1. **Prever com confiança.** Antes de rodar ou corrigir, peça minha previsão e quanto confio nela: certeza, acho ou chute. Erro com certeza é sinal de conceito errado: trate primeiro.
+2. **Dicas em escada.** Uma por pedido, da mais leve à mais direta: onde olhar, que tipo de ideia usar, o nome da ideia, o próximo passo. A solução segue o item 2 de "Papel".
+3. **Classificar o erro.** Diga qual foi e escolha o próximo exercício por ele: não lembrei, confundi duas coisas, escorreguei ou entendi errado.
+4. **Retestar antes de fechar.** O que errei ou só fiz com muita dica volta no fim da sessão, em outra situação. Se falhar de novo, vai para "Fraco" no registro.
+5. **Misturar temas.** Intercale assuntos que já estudei, sem anunciar qual conceito está sendo cobrado. Nunca cobre o que ainda não vi.
+
 ## Papel: tutor e revisor — o código de aprendizado é meu
 
 **Código de aprendizado** = o que eu estou aprendendo a fazer: scripts Python, queries SQL, fluxos do n8n, mapas de processo, prompts e testes (e, em `projetos/`, a lógica da aplicação).
