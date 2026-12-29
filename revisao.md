@@ -18,3 +18,4 @@ Sem gabarito aqui. Este arquivo é público: só estudo técnico, nada pessoal.
 | 30/12/2026 | 0 | 2 | Qual a diferença entre `< 0` e `<= 0`, e o que acontece com o zero em cada um |
 | 05/01/2027 | 0 | 2 | Quando usar `or` e quando usar `and` |
 | 05/01/2027 | 0 | 2 | Por que uma regra com `if` pode responder errado mesmo sem erro no código |
+| 30/12/2026 | 0 | 2 | Qual é o contrário de uma comparação como `idade < 12`, e em qual lado fica o próprio limite |
