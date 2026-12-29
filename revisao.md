@@ -12,3 +12,6 @@ Sem gabarito aqui. Este arquivo é público: só estudo técnico, nada pessoal.
 | 06/01/2027 | 0 | 1 | A diferença entre `TypeError` e `ValueError`, e de quem é o problema em cada um |
 | 09/01/2027 | 0 | 1 | Por que a ordem das linhas importa |
 | 09/01/2027 | 0 | 1 | Explicar o `pedido.py` inteiro sem olhar |
+| 30/12/2026 | 0 | 2 | O que acontece quando o valor é igual ao limite, com `>` e com `>=` |
+| 30/12/2026 | 0 | 2 | O que é um erro de lógica e como perceber um |
+| 05/01/2027 | 0 | 2 | Num `if` com `elif`, o que acontece quando duas condições são verdadeiras |
