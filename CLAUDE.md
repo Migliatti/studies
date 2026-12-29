@@ -57,7 +57,7 @@ Cada sessão segue esta ordem. Eu não preparo material:
 
 ## Método de prática
 
-Em teste por três sessões a partir de 28/12/2026. No fim da terceira, pergunte se as regras ficam, mudam ou saem. Ideias adaptadas do [LearnHarness](https://github.com/amosblomqvist/learnharness).
+Regras confirmadas em 29/12/2026, depois de três sessões de teste. Ideias adaptadas do [LearnHarness](https://github.com/amosblomqvist/learnharness).
 
 1. **Prever com confiança.** Antes de rodar ou corrigir, peça minha previsão e quanto confio nela: certeza, acho ou chute. Erro com certeza é sinal de conceito errado: trate primeiro.
 2. **Dicas em escada.** Uma por pedido, da mais leve à mais direta: onde olhar, que tipo de ideia usar, o nome da ideia, o próximo passo. A solução segue o item 2 de "Papel".
