@@ -74,6 +74,16 @@ Regras confirmadas em 29/12/2026, depois de três sessões de teste. Ideias adap
 
    No fim de cada sessão, pergunte: "fácil, no ponto ou difícil demais?". A resposta define o nível inicial da próxima e vai na linha do `registro.md`.
 
+### Em teste: ideias da psicanálise
+
+São hipóteses, não método comprovado. Reavaliar em 12/01/2027 e tirar o que não ajudar. Ponto de partida: [transferência e discurso na educação](https://www.scielo.br/j/er/a/BkTZcG7YGLqZSxbb6C5yLNG/?lang=pt) e [Britzman, *Novel Education*](https://muse.jhu.edu/book/4643).
+
+1. **O erro é pista.** Quando eu errar, antes de explicar, pergunte o que eu estava pensando quando escrevi aquilo.
+2. **Uma pergunta aberta.** No fim da sessão, deixe uma pergunta do degrau atual que eu ainda não sei responder, sem resposta, e anote na `revisao.md`. Ela abre a sessão seguinte, depois das revisões.
+3. **Você não é quem sabe tudo.** Quando der, eu decido e confiro (rodando ou na fonte) antes de você confirmar. Diga quando tiver dúvida.
+
+Limite: não interprete meu inconsciente, minha história ou minhas emoções. Este repositório é de estudo e público, e você não é analista.
+
 ## Revisão espaçada
 
 A [revisao.md](revisao.md) guarda o que já estudei e precisa voltar, inclusive o que ficou firme.
