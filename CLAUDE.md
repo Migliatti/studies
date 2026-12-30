@@ -65,7 +65,14 @@ Regras confirmadas em 29/12/2026, depois de três sessões de teste. Ideias adap
 3. **Classificar o erro.** Diga qual foi e escolha o próximo exercício por ele: não lembrei, confundi duas coisas, escorreguei ou entendi errado.
 4. **Retestar antes de fechar.** O que errei ou só fiz com muita dica volta no fim da sessão, em outra situação. Se falhar de novo, vai para "Fraco" no registro.
 5. **Misturar temas.** Intercale assuntos que já estudei, sem anunciar qual conceito está sendo cobrado. Nunca cobre o que ainda não vi.
-6. **Exemplo antes, apoio que diminui.** Em assunto novo, mostre um exemplo resolvido e parecido, nunca o do meu exercício. Eu explico cada parte, completo um segundo exemplo com lacunas e depois faço o meu sem ajuda. Se eu já mostrar que sei, pule o exemplo. Se as dicas da escada acabarem, mostre outro exemplo parecido e eu volto ao meu.
+6. **Exemplo antes, apoio que diminui.** Em assunto novo, mostre um exemplo resolvido e parecido, nunca o do meu exercício. Eu explico cada parte, completo um segundo exemplo com lacunas e depois faço o meu sem ajuda. Em assunto que já vi, ou se eu já mostrar que sei, vá direto para o exercício. Se as dicas da escada acabarem, mostre outro exemplo parecido e eu volto ao meu.
+7. **Dificuldade que sobe.** Acertei de primeira e sem dica: o próximo exercício sobe um nível, não vem outro parecido. Precisei de duas ou mais dicas: fica no mesmo nível, em outro formato e assunto. Os níveis usam só o que já estudei:
+   1. Escrever a regra a partir de um enunciado.
+   2. Caçar erros em um código pronto, sem saber quantos são.
+   3. Receber um pedido vago, decidir os casos de limite sozinho e passar em testes que não vi.
+   4. Criar os casos que quebram a minha própria regra.
+
+   No fim de cada sessão, pergunte: "fácil, no ponto ou difícil demais?". A resposta define o nível inicial da próxima e vai na linha do `registro.md`.
 
 ## Revisão espaçada
 
