@@ -8,7 +8,7 @@ Meu caderno público de estudo: exercícios, código e registro do que estou apr
 
 O projeto é um **classificador de pedidos**: ele lê o que as pessoas pedem e diz o que é urgente.
 
-**Degrau atual:** 2 — Decidir. O degrau 1 ficou pronto em 28/12/2026.
+**Degrau atual:** 4 — Organizar. O degrau 1 ficou pronto em 28/12/2026; o 2 e o 3, em 30/12/2026.
 
 ## A Escada
 
@@ -94,12 +94,12 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 **Pergunta:** como o programa escolhe?
 
-- [ ] Estudar comparação, `if`, `elif` e `else` (exercícios da sessão)
-- [ ] Escrever em português a minha regra: o que faz um pedido ser urgente?
-- [ ] **Programa:** recebe um pedido e responde "urgente" ou "normal"
-- [ ] Achar um pedido que engana a regra e anotar
+- [x] Estudar comparação, `if`, `elif` e `else` (exercícios da sessão)
+- [x] Escrever em português a minha regra: o que faz um pedido ser urgente?
+- [x] **Programa:** recebe um pedido e responde "urgente" ou "normal"
+- [x] Achar um pedido que engana a regra e anotar
 
-**Subo quando:** digo, antes de rodar, o que o programa vai responder para três pedidos.
+**Subo quando:** [x] digo, antes de rodar, o que o programa vai responder para três pedidos.
 
 > Guardar esta regra. No degrau 11 ela é a adversária da IA.
 
@@ -107,10 +107,10 @@ Antes de construir para alguém, entender o problema de alguém. Sem oferecer so
 
 **Pergunta:** como ele faz a mesma coisa muitas vezes?
 
-- [ ] Estudar lista e `for` (exercícios da sessão)
-- [ ] **Programa:** classifica 10 pedidos de uma lista e conta quantos são urgentes
+- [x] Estudar lista e `for` (exercícios da sessão)
+- [x] **Programa:** classifica 10 pedidos de uma lista e conta quantos são urgentes
 
-**Subo quando:** acrescento o 11º pedido sem mexer no resto do código.
+**Subo quando:** [x] acrescento o 11º pedido sem mexer no resto do código.
 
 ## Degrau 4: Organizar
 
