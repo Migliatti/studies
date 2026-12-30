@@ -1,6 +1,6 @@
 # Roadmap de Estudos: Backend Mínimo Viável (TypeScript + IA)
 
-> **Arquivada em 23/12/2026.** A grade atual está no [README](../README.md). Os caminhos abaixo (`./notas/`, `projetos/`) são relativos à raiz do repositório.
+> **Arquivada em 23/12/2026.** A grade atual está no [README](../README.md). Os caminhos abaixo (`./notas/`, `projetos/`) são os da época, relativos à raiz do repositório; as notas hoje estão em [notas/](notas/).
 
 Repositório pessoal para acompanhar meu progresso, registrar anotações e guardar projetos práticos rumo à primeira vaga de desenvolvimento backend.
 

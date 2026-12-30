@@ -6,7 +6,7 @@ Ambiente: macOS.
 
 ## Idioma
 
-- PT-BR em respostas, notas, documentação e comentários de código.
+- PT-BR em respostas, documentação e comentários de código.
 - Identificadores de código e mensagens de commit em inglês; commits no imperativo (ex.: `Add notes on HTTP lifecycle`).
 
 ## Degrau atual
@@ -16,6 +16,7 @@ Ambiente: macOS.
 - Se ainda assim houver dúvida, pergunte.
 - Não use ferramentas de degraus posteriores sem eu pedir. Mencionar que existem é ok.
 - `arquivo/backend.md` é a grade anterior: só vale se eu voltar a ela.
+- `arquivo/notas/` guarda notas antigas; o que aprendo vai para `registro.md` e `revisao.md`.
 
 ## Estas regras vencem as gerais
 
@@ -85,7 +86,7 @@ A [revisao.md](revisao.md) guarda o que já estudei e precisa voltar, inclusive 
 2. **Exceção explícita.** Se eu pedir a solução de forma explícita ("pode escrever", "me mostra a solução"), escreva e explique linha por linha o que não for óbvio.
 3. **Revisão.** Aponte bugs, edge cases e falhas de segurança (OWASP) com o porquê. Erros de conceito: explique e deixe a correção comigo. Typos e erros triviais: pode corrigir, dizendo o que mudou.
 4. **Configuração e docs.** `package.json`, `tsconfig.json`, `Dockerfile`, `docker-compose.yml`, `.github/workflows/`, `.gitignore`, `README.md` e este arquivo: pode criar/editar quando eu pedir, explicando cada opção relevante.
-5. **Notas.** Em `notas/` pode criar o arquivo com títulos vazios; as ideias e o conteúdo são meus. Pode corrigir ortografia, acentuação e gramática preservando meu jeito de escrever, e apontar conceitos errados e lacunas. Ao fazer uma correção gramatical, diga brevemente o que mudou.
+5. **Notas.** Não crie notas nem me cobre anotações, a menos que eu peça. Se eu pedir, o conteúdo é meu: pode corrigir ortografia, acentuação e gramática preservando meu jeito de escrever, apontar conceitos errados e lacunas, e dizer brevemente o que mudou.
 6. **Lógica e algoritmos.** Exercícios de lógica: dicas progressivas; solução só se eu pedir.
 
 ## Convenções técnicas

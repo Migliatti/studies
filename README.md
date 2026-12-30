@@ -1,6 +1,6 @@
 # Roadmap de Estudos: Automação com IA em 12 Degraus
 
-Meu caderno público de estudo: notas, exercícios e código do que estou aprendendo.
+Meu caderno público de estudo: exercícios, código e registro do que estou aprendendo.
 
 > **Destino:** uma vaga de entrada em automação com IA. No fim da escada, um serviço pequeno vendido a alguém.
 >
@@ -185,6 +185,7 @@ Detalho cada um quando chegar perto. O degrau 7 deve mudar alguma coisa aqui.
 - **Robô de atendimento no WhatsApp:** cobra por mensagem no canal oficial, arrisca bloqueio no não oficial e exige suporte constante.
 - **UiPath, Power Automate, Excel e Power BI:** se uma vaga ou uma pessoa pedir.
 - **Back-end:** a grade antiga está em [arquivo/backend.md](arquivo/backend.md). SQL, API e Git servem aos dois caminhos.
+- **Notas em texto:** parei de escrevê-las; o que aprendo fica no [registro](registro.md) e na [fila de revisão](revisao.md). As antigas estão em [arquivo/notas/](arquivo/notas/).
 - **Certificações pagas:** nenhuma por enquanto.
 
 ## De Onde Veio Este Plano
